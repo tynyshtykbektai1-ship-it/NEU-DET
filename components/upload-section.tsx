@@ -72,7 +72,7 @@ export function UploadSection() {
       const formData = new FormData()
       formData.append("file", file)
 
-      const response = await fetch("http://127.0.0.1:8000/NEU-DET", {
+      const response = await fetch("https://tynyshtyk-btynneu-det.hf.space/NEU-DET", {
         method: "POST",
         body: formData,
       })
